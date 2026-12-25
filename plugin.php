@@ -1,20 +1,9 @@
 <?php
 /*
 dj_plugin_name: Djebel Mailer DKIM
-dj_plugin_uri: https://djebel.com/plugins/djebel-mailer-dkim
 dj_description: Signs the emails a djebel site sends with DKIM
 dj_version: 1.0.0
-dj_load_priority: 20
-dj_tags: email, mailer, dkim, signature, dns
-dj_stable_version: 1.0.0
-dj_min_php_ver: 7.4
-dj_min_dj_app_ver: 1.0.0
-dj_tested_with_dj_app_ver: 1.0.0
-dj_author_name: Svetoslav Marinov (Slavi)
-dj_company_name: Orbisius
-dj_author_uri: https://orbisius.com
-dj_text_domain: djebel-plugin-mailer-dkim
-dj_license: gpl2
+dj_license: GPL-2.0-or-later
 */
 
 $obj = Djebel_Plugin_Mailer_Dkim::getInstance();
